@@ -48,9 +48,7 @@ INSERT INTO `asiakas` (`id`, `etunimi`, `sukunimi`, `katuosoite`, `postitoimipai
 (3, 'Veikko', 'Uudenmäki', 'Jenkkisaapankatu 23', '07310 Lappeenranta', '04571012430971', '1985-03-21', 'Veikko.Uudenmaki@gmail.com'),
 (4, 'Aaro', 'Seinäjoki', 'Vuorenjuuren tie 4', '01310 Kerava', '0415678183', '2007-08-17', 'Aaro.Seinajoki@gmail.com'),
 (5, 'Eerika', 'Hemäläinen', 'Sivuusjoki 3', '04210 Espoo', '045109342198', '1994-10-24', 'Eerika.Hemalainen@hotmail.net'),
-(6, 'Veikko', 'Uudenmäki', 'Jenkkisaapankatu 23', '07310 Lappeenranta', '04571012430971', '1985-03-21', 'Veikko.Uudenmaki@gmail.com'),
-(7, 'Aaro', 'Seinäjoki', 'Vuorenjuuren tie 4', '01310 Kerava', '0415678183', '2007-08-17', 'Aaro.Seinajoki@gmail.com'),
-(8, 'Olli', 'Kunnilainen', 'Viidensivun tie 83', '04178 Jyväskyllä', '040141573', '2001-03-21', 'Olli.Kunnilainen@live.fi');
+(6, 'Olli', 'Kunnilainen', 'Viidensivun tie 83', '04178 Jyväskyllä', '040141573', '2001-03-21', 'Olli.Kunnilainen@live.fi');
 
 -- --------------------------------------------------------
 
