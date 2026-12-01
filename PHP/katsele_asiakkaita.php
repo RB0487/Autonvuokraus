@@ -63,7 +63,11 @@ $tulos = mysqli_query($yhteys, $sql);
         <?php } ?>
 
     </table>
+<<<<<<< HEAD
     <p> <a href="lisaa_asiakas.php"> Lisää asiakas </a> </p>
+=======
+
+>>>>>>> refs/remotes/origin/main
 </body>
 
 </html>

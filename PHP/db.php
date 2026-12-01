@@ -36,7 +36,10 @@ date_default_timezone_set('Europe/Helsinki');
     <ul>
         <li><a href="katsele_autoja.php">Katsele autoja</a></li>
         <li> <a href="katsele_asiakkaita.php">Katsele asiakkaita</a> </li>
+<<<<<<< HEAD
         <li> <a href="katsele_vuokrauksia.php">Katsele vuokrauksia</a> </li>
+=======
+>>>>>>> refs/remotes/origin/main
         <!-- TEE: linkit muille sivuille, kun ne on tehty -->
     </ul>
 </body>
