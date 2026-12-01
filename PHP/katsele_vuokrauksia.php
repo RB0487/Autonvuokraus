@@ -12,7 +12,10 @@ $sql = "SELECT s.id, s.aloituspvm, s.lopetuspvm, s.palautettu,
 
 $tulos = mysqli_query($yhteys, $sql);
 ?>
-
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
 <table>
     <tr>
         <th>Asiakas</th>

@@ -40,7 +40,7 @@ $tulos = mysqli_query($yhteys, $sql);
         <tr>
 
             <td>
-                <img src="../images/<?= htmlspecialchars($rivi['malli']) ?>.png" width="100">
+                <img src="../images/<?= htmlspecialchars($rivi['malli']) ?>.jpg" width="100">
             </td>
 
             <td><?= htmlspecialchars($rivi['rekno']) ?></td>
